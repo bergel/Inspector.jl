@@ -93,15 +93,4 @@ function Inspector.views(obj::Vector{T}) where T <: Number
 end
 ```
 
-```Julia
-struct MyPoint
-    x
-    y
-end
-
-function Inspector.views(p::MyPoint)
-    return [Inspector.view_basic]
-end
-
-
-```
+<img width="867" height="721" alt="Screenshot 2025-10-15 at 20 27 44" src="https://github.com/user-attachments/assets/78dce5b0-ec5a-4d49-911d-68e3521d4882" />
