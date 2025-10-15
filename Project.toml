@@ -1,0 +1,17 @@
+name = "Inspector"
+uuid = "23da3b56-d409-4ebc-bee4-1a820e92034d"
+authors = ["Alexandre Bergel"]
+version = "1.0.0-DEV"
+
+[deps]
+REPL = "3fa0cd96-eef1-5676-8a61-b3b8758bbffb"
+Statistics = "10745b16-79ce-11e8-11f9-7d13ad32a3b2"
+
+[compat]
+julia = "1.6.7"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]
