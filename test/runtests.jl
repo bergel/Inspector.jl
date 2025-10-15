@@ -17,7 +17,8 @@ using Statistics
         io = IOBuffer()
         i([1,2,3]; io)
         output = String(take!(io))
-        @test contains(output, "Typeof: Vector{Int64}\nValue: [1, 2, 3]\n")
+        @test contains(output, "Typeof: Vector{Int64}\nValue: [1, 2, 3]\n") ||
+              contains(output, "Typeof: Vector{Int32}\nValue: [1, 2, 3]\n")
         @test navigations([1,2,3]) |> length == 1
         @test navigation_structural([1,2,3]) |> length == 3
 
