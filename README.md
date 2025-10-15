@@ -1,6 +1,6 @@
 # Inspector
 
-[![Build Status](https://github.com/bergel/Inspector.jl/actions/workflows/CI.yml/badge.svg?branch=main)](https://github.com/bergel/Inspector.jl/actions/workflows/CI.yml?query=branch%3Amain)
+[![Run tests](https://github.com/bergel/Inspector.jl/actions/workflows/run_tests.yml/badge.svg)](https://github.com/bergel/Inspector.jl/actions/workflows/run_tests.yml)
 
 ## Examples
 
