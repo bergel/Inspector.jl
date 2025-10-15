@@ -35,9 +35,7 @@ using Statistics
             end
             return [
                 Inspector.view_basic,
-                (o, io=stdout)->begin
-                    print_statistics(o, io)
-                end]
+                print_statistics]
         end
 
         @test views([1,2,3]) |> length == 2
